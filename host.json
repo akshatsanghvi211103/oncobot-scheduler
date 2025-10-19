@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  "logging": {
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "excludedTypes": "Request"
+      }
+    },
+    "logLevel": {
+      "default": "Information",
+      "Function.schedule_trigger": "Information",
+      "Function.health": "Information", 
+      "Function.trigger_manual": "Information"
+    }
+  },
+  "functionTimeout": "00:10:00",
+  "healthMonitor": {
+    "enabled": false
+  },
+  "http": {
+    "routePrefix": "api"
+  },
+  "extensions": {
+    "timers": {
+      "maxDelay": "00:05:00"
+    }
+  }
+}
